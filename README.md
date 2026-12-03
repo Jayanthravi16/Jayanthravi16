@@ -57,7 +57,7 @@ Asset #1 : Investing in myself every day.
 <tr>
 <td width="33%" valign="top">
 
-### 🧬 VeriFace
+### 🧬 SnapClass
 *AI Biometric Attendance*
 
 `Python` `dlib` `scikit-learn` `Docker` `PyTest` `GitHub Actions`
